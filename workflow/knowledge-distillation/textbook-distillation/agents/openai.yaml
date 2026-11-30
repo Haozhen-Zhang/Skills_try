@@ -1,0 +1,4 @@
+interface:
+  display_name: "教材蒸馏"
+  short_description: "把教材的知识、推导与选法做成可检索、可核源、可评估的学科 Skill"
+  default_prompt: "用 $textbook-distillation 把这份教材蒸馏成可用于讲解、推导和解题的学科 Skill，并报告核验范围。"

@@ -1,0 +1,284 @@
+PASS no symlinks
+PASS unique SKILL.md
+PASS frontmatter delimiters
+PASS skill name / root
+PASS skill description
+PASS active release marker
+PASS frontmatter keys
+PASS release entrypoints
+PASS 24 unique topic IDs
+PASS index/JSON sets
+PASS index/JSON events
+PASS index/JSON count
+PASS index/JSON distribution
+PASS index/JSON transform
+PASS index/JSON binomial
+PASS index/JSON bayes
+PASS index/JSON polya
+PASS index/JSON expectation
+PASS index/JSON variance
+PASS index/JSON multinomial
+PASS index/JSON generating
+PASS index/JSON poisson
+PASS index/JSON normal
+PASS index/JSON lln
+PASS index/JSON clt
+PASS index/JSON walk
+PASS index/JSON markov
+PASS index/JSON martingale
+PASS index/JSON measure
+PASS index/JSON tails
+PASS index/JSON portfolio
+PASS index/JSON option
+PASS index/JSON waiting
+PASS 96 topic/depth bundles readable
+PASS new alias conditional distribution
+PASS new alias exchangeability
+PASS new alias central limit theorem
+PASS new alias almost surely
+PASS new alias Markov chains
+PASS new alias random variables
+PASS new alias stopping times
+PASS new alias uncorrelated
+PASS new alias law of total probability
+PASS new alias 条件分布
+PASS unknown fallback
+PASS source warns PDF not read
+PASS multi-topic dedup
+PASS evaluation isolation rule
+PASS source limitation rule
+PASS historical audit 410 rows
+PASS original PDF SHA256
+RELEASE STRUCTURAL CHECKS 51
+PASS binomial normalization
+PASS Poisson normalization (truncated at k=80)
+PASS Poisson mean and variance
+PASS Poisson zero parameter
+PASS normal symmetry
+PASS Bayes base rate
+PASS multinomial covariance
+PASS fixed total variance zero
+PASS periodic chain
+PASS stationary distribution
+PASS one-period option
+PASS put-call parity
+PASS pairwise but not mutual independence
+13 checks passed.
+REGRESSION verify.py 13 / 13
+PASS exactly two indicator
+PASS unobserved pre-sampling
+PASS multinomial covariance enumeration
+PASS reinforced urn marginal
+PASS walk harmonic residual 1/2
+PASS walk harmonic residual 2/3
+PASS fair walk mean residual
+PASS stationary vector
+PASS periodic Cesaro
+PASS replication both states
+PASS replication price
+PASS minimum variance two assets
+PASS martingale finite stopping mean
+PASS binomial rare event limit
+PASS symbolic covariance expansion
+PASS symbolic normal square completion
+PASS symbolic Poisson mean variance
+PASS symbolic constrained optimization
+REGRESSION audit_verify.py 18 / 18
+PASS W01 indicator expectation via enumeration
+PASS W01 complement probability
+PASS W02 occupancy n=3
+PASS W02 occupancy n=4
+PASS W02 occupancy n=5
+PASS W03 unobserved vs observed
+PASS W04 latent conditional mixture
+PASS W05 Poisson splitting factorial cancellation
+PASS W06 CDF branch endpoints
+PASS W07 non-identical variance by exact enumeration
+PASS W08 run wait p=1/3
+PASS W08 run wait p=1/2
+PASS W08 run wait p=1
+PASS W09 independent finite-horizon recursion
+PASS W10 constraint boundary
+PASS W10 both state replication
+PASS Q03 hypergeometric vs replacement
+PASS Q06 different counts expectation
+PASS Q07 stage waiting expectations
+PASS Q09 PGF coefficient via path enumeration
+PASS Q13 Chebyshev bound
+PASS Q17 periodic distribution
+PASS Q19 min variance grid
+PASS Q20 both state replication
+REGRESSION v03_verify.py 24 / 24
+PASS N01 exclusive OR 3/5
+PASS N02 exact allocation 90
+PASS N03 reciprocal probability 3/4
+PASS N04 Bayes joint 2/5
+PASS N05 specified objects 1/7
+PASS N06 two distinct 21/64
+PASS N07 second moment 11/2
+PASS N07 variance direct 9/2
+PASS N08 density tail 7/8
+PASS N09 observed draw 1/2
+PASS N10 Polya paths 3/10
+PASS N11 covariance 45
+PASS N12 factorial moment 10/3
+PASS N13 all fail 12/125
+PASS N13 all succeed 8/125
+PASS N14 conditional Poisson 150/343
+PASS N15 Poisson increments 0.036631277777468364
+PASS N18 two-step law [Fraction(14, 25), Fraction(11, 25)]
+PASS N19 variance 36/13
+PASS N20 replication price 40/7
+PASS N20 upper payoff 10
+PASS N20 lower payoff 0
+PASS M01 instruments 1/3
+PASS M02 shared batch 1/4
+PASS M03 coverage enum 81/50
+PASS M06 block count 3/28
+PASS M08 latent rate 13/50
+PASS M10 aggregated multinomial 9/10
+PASS M13 sample size 2000
+PASS M14 geometric 37/64
+PASS M19 correlated errors 19/20
+PASS M20 replication 15/11
+PASS F01 Borel truncated expectation t=1..8
+PASS P10 independent Gaussian variance n=100 101/200
+PASS exact indicator value, all 8 cases
+PASS N16 normal interval endpoints 0.8185946141203637
+PASS N17 walk probability 1/3
+PASS N17 walk mean 8
+REGRESSION v04_verify.py 38 / 38
+PASS sets quick
+PASS sets standard
+PASS sets deep
+PASS sets source
+PASS events quick
+PASS events standard
+PASS events deep
+PASS events source
+PASS count quick
+PASS count standard
+PASS count deep
+PASS count source
+PASS distribution quick
+PASS distribution standard
+PASS distribution deep
+PASS distribution source
+PASS transform quick
+PASS transform standard
+PASS transform deep
+PASS transform source
+PASS binomial quick
+PASS binomial standard
+PASS binomial deep
+PASS binomial source
+PASS bayes quick
+PASS bayes standard
+PASS bayes deep
+PASS bayes source
+PASS polya quick
+PASS polya standard
+PASS polya deep
+PASS polya source
+PASS expectation quick
+PASS expectation standard
+PASS expectation deep
+PASS expectation source
+PASS variance quick
+PASS variance standard
+PASS variance deep
+PASS variance source
+PASS multinomial quick
+PASS multinomial standard
+PASS multinomial deep
+PASS multinomial source
+PASS generating quick
+PASS generating standard
+PASS generating deep
+PASS generating source
+PASS poisson quick
+PASS poisson standard
+PASS poisson deep
+PASS poisson source
+PASS normal quick
+PASS normal standard
+PASS normal deep
+PASS normal source
+PASS lln quick
+PASS lln standard
+PASS lln deep
+PASS lln source
+PASS clt quick
+PASS clt standard
+PASS clt deep
+PASS clt source
+PASS walk quick
+PASS walk standard
+PASS walk deep
+PASS walk source
+PASS markov quick
+PASS markov standard
+PASS markov deep
+PASS markov source
+PASS martingale quick
+PASS martingale standard
+PASS martingale deep
+PASS martingale source
+PASS measure quick
+PASS measure standard
+PASS measure deep
+PASS measure source
+PASS tails quick
+PASS tails standard
+PASS tails deep
+PASS tails source
+PASS portfolio quick
+PASS portfolio standard
+PASS portfolio deep
+PASS portfolio source
+PASS option quick
+PASS option standard
+PASS option deep
+PASS option source
+PASS waiting quick
+PASS waiting standard
+PASS waiting deep
+PASS waiting source
+PASS probe 集合的德摩根公式是什么？
+PASS probe 事件互斥是否相互独立？
+PASS probe 排列与分箱计数
+PASS probe CDF 的定义是什么
+PASS probe 推导随机变量函数变换的雅可比
+PASS probe 无放回预抽样
+PASS probe Bayes 后验和似然
+PASS probe Pólya urn 可交换性
+PASS probe 指示变量求期望
+PASS probe 推导多项分布的协方差
+PASS probe 特征函数与矩母函数
+PASS probe 泊松过程的定义
+PASS probe Poisson 分类，固定总数与随机总数
+PASS probe 正态近似与 Stirling
+PASS probe 证明非同分布大数定律
+PASS probe 中心极限定理为何成立
+PASS probe 随机游走首达概率
+PASS probe Markov chain 平稳分布原书页码
+PASS probe 证明可选停止定理的条件
+PASS probe Borel 域与可测性
+PASS probe Pareto 厚尾的方差
+PASS probe 投资组合卖空约束
+PASS probe 期权定价与风险中性
+PASS probe 几何分布等待时间
+PASS probe Poisson-binomial 分布生成函数
+PASS probe Markov inequality
+PASS unknown 今天午餐吃什么
+PASS unknown 请给我一个没有任何专业词的数学问题
+PASS out-of-scope
+PASS source fallback
+PASS explicit dedup
+PASS F05 priority
+PASS Borel correction
+TOTAL 129 routing checks
+PROBE_TOTALS 259404 586050
+CORE_BYTES 4910 7402
+REGRESSION v05_verify.py 129 / 129
+REGRESSION TOTAL 222 / 222

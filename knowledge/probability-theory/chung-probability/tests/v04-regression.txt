@@ -1,0 +1,56 @@
+PASS binomial normalization
+PASS Poisson normalization (truncated at k=80)
+PASS Poisson mean and variance
+PASS Poisson zero parameter
+PASS normal symmetry
+PASS Bayes base rate
+PASS multinomial covariance
+PASS fixed total variance zero
+PASS periodic chain
+PASS stationary distribution
+PASS one-period option
+PASS put-call parity
+PASS pairwise but not mutual independence
+13 checks passed.
+PASS exactly two indicator
+PASS unobserved pre-sampling
+PASS multinomial covariance enumeration
+PASS reinforced urn marginal
+PASS walk harmonic residual 1/2
+PASS walk harmonic residual 2/3
+PASS fair walk mean residual
+PASS stationary vector
+PASS periodic Cesaro
+PASS replication both states
+PASS replication price
+PASS minimum variance two assets
+PASS martingale finite stopping mean
+PASS binomial rare event limit
+PASS symbolic covariance expansion
+PASS symbolic normal square completion
+PASS symbolic Poisson mean variance
+PASS symbolic constrained optimization
+PASS W01 indicator expectation via enumeration
+PASS W01 complement probability
+PASS W02 occupancy n=3
+PASS W02 occupancy n=4
+PASS W02 occupancy n=5
+PASS W03 unobserved vs observed
+PASS W04 latent conditional mixture
+PASS W05 Poisson splitting factorial cancellation
+PASS W06 CDF branch endpoints
+PASS W07 non-identical variance by exact enumeration
+PASS W08 run wait p=1/3
+PASS W08 run wait p=1/2
+PASS W08 run wait p=1
+PASS W09 independent finite-horizon recursion
+PASS W10 constraint boundary
+PASS W10 both state replication
+PASS Q03 hypergeometric vs replacement
+PASS Q06 different counts expectation
+PASS Q07 stage waiting expectations
+PASS Q09 PGF coefficient via path enumeration
+PASS Q13 Chebyshev bound
+PASS Q17 periodic distribution
+PASS Q19 min variance grid
+PASS Q20 both state replication

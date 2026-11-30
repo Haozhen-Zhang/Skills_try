@@ -1,0 +1,27 @@
+﻿query,mode,topics,unique_files,selected_utf8_bytes,same_files_full_utf8_bytes
+集合的德摩根公式是什么？,quick,sets,2,2368,5823
+事件互斥是否相互独立？,standard,events,5,7251,20635
+排列与分箱计数,standard,count,4,5280,18909
+CDF 的定义是什么,quick,distribution,2,2791,6345
+推导随机变量函数变换的雅可比,deep,distribution transform,7,12030,25667
+无放回预抽样,standard,binomial,7,12035,25359
+Bayes 后验和似然,standard,bayes,4,5935,20139
+Pólya urn 可交换性,standard,polya,4,6065,20139
+指示变量求期望,standard,expectation,5,6359,20748
+推导多项分布的协方差,deep,variance multinomial,7,10308,24360
+特征函数与矩母函数,standard,generating,4,5503,19667
+泊松过程的定义,quick,poisson,2,4523,7951
+Poisson 分类，固定总数与随机总数,standard,bayes multinomial poisson,6,15249,26086
+正态近似与 Stirling,standard,normal,5,8645,24153
+证明非同分布大数定律,deep,lln,8,17968,30743
+中心极限定理为何成立,deep,clt,8,17378,30743
+随机游走首达概率,standard,walk,4,8004,20767
+Markov chain 平稳分布原书页码,source,markov,12,24704,38287
+证明可选停止定理的条件,deep,martingale,8,12482,28754
+Borel 域与可测性,standard,measure,7,10365,25759
+Pareto 厚尾的方差,standard,variance tails,7,10381,25450
+投资组合卖空约束,standard,portfolio,5,5417,20179
+期权定价与风险中性,standard,option,4,5190,19244
+几何分布等待时间,standard,waiting,6,12031,25467
+Poisson-binomial 分布生成函数,standard,binomial generating poisson,9,20547,31306
+Markov inequality,standard,lln,5,10595,23370
