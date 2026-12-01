@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文陪读与基础补讲"
+  short_description: "用中文速读论文、陪读公式、拆解证明，按读者的实际困难补讲机器学习基础"
+  default_prompt: "用 $paper-reading-tutor 陪我读这篇论文，先定位最值得读的一节，再从我卡住的地方展开。"
